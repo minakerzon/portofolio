@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mina Adly Fahmy — GIS Manager</title>
-<meta name="description" content="Mina Adly Fahmy, Geographic Information Systems (GIS) Manager. 15 years building enterprise GIS, BIM-to-GIS integration and satellite analysis across Egypt's national planning and agricultural projects.">
+<meta name="description" content="Mina Adly Fahmy, Geographic Information Systems (GIS) Manager. 15 years architecting enterprise GIS systems, BIM-to-GIS integrations, and AI-driven satellite analysis across Egypt's national planning and agricultural sectors.">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Mina Adly Fahmy — GIS Manager">
@@ -12,7 +12,7 @@
 <style>
 :root{
   --bg:#080d16; --surface:#0f1725; --line:rgba(148,178,214,.16);
-  --ink:#eaf1fb; --muted:#93a7c3; --accent:#5eead4;
+  --ink:#eaf1fb; --muted:#9db0cb; --accent:#5eead4;
   --max:760px;
 }
 *{box-sizing:border-box}
@@ -30,49 +30,56 @@ body::before{
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 
-.hero{padding:56px 0 40px}
-.pill{
-  display:inline-block;margin:0 0 22px;padding:6px 14px;border-radius:100px;
-  border:1px solid var(--line);background:rgba(94,234,212,.08);
-  color:var(--accent);font-size:13px;letter-spacing:.02em;
-}
-h1{margin:0;font-size:clamp(2.1rem,9vw,3.4rem);line-height:1.05;letter-spacing:-.02em;font-weight:700}
-.role{margin:10px 0 0;font-size:clamp(1.05rem,4.4vw,1.35rem);font-weight:600;color:var(--accent);line-height:1.35}
-.lede{margin:18px 0 0;font-size:1.02rem;color:var(--muted);max-width:56ch}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;margin:32px 0 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--line)}
-.stat{background:var(--surface);padding:16px 14px}
-.stat b{display:block;font-size:1.6rem;line-height:1.1;letter-spacing:-.01em}
-.stat span{display:block;margin-top:4px;font-size:12px;color:var(--muted);letter-spacing:.02em}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
-.btn{
-  display:inline-block;padding:12px 20px;border-radius:10px;font-size:15px;font-weight:600;
-  background:var(--accent);color:#04231f;border:1px solid var(--accent);min-height:44px;
-}
+nav{border-bottom:1px solid var(--line);background:rgba(8,13,22,.9);position:sticky;top:0;z-index:5;backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.logo{font-weight:700;letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
+.logo b{color:var(--accent);font-weight:700}
+.nav-menu{display:flex;gap:12px;font-size:13px;white-space:nowrap}
+.nav-menu a{color:var(--muted)}
+.nav-menu a:hover{color:var(--accent);text-decoration:none}
+.nav-menu .nav-btn{color:var(--accent);border:1px solid var(--line);border-radius:100px;padding:5px 11px}
+@media(max-width:540px){.nav-menu a[href="#experience"],.nav-menu a[href="#skills"]{display:none}.nav-menu{gap:10px;font-size:12.5px}}
+
+.hero{padding:44px 0 8px}
+.pill{display:inline-block;margin:0 0 20px;padding:6px 14px;border-radius:100px;
+  border:1px solid var(--line);background:rgba(94,234,212,.08);color:var(--accent);font-size:13px}
+h1{margin:0;font-size:clamp(2.1rem,9vw,3.2rem);line-height:1.05;letter-spacing:-.02em;font-weight:700}
+.role{margin:10px 0 0;font-size:clamp(1.05rem,4.4vw,1.3rem);font-weight:600;color:var(--accent);line-height:1.35}
+.lede{margin:16px 0 0;font-size:1.02rem;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-size:15px;font-weight:600;
+  background:var(--accent);color:#04231f;border:1px solid var(--accent);min-height:44px}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 .btn:hover{text-decoration:none;opacity:.92}
 
-section{padding:44px 0 0;scroll-margin-top:16px}
-h2{margin:0 0 6px;font-size:1.5rem;letter-spacing:-.01em}
-.sub{margin:0 0 22px;color:var(--muted);font-size:.95rem;max-width:60ch}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;margin:30px 0 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--line)}
+.stat{background:var(--surface);padding:16px 14px}
+.stat b{display:block;font-size:1.55rem;line-height:1.1;letter-spacing:-.01em}
+.stat span{display:block;margin-top:4px;font-size:12px;color:var(--muted)}
+.stats .stat:last-child:nth-child(odd){grid-column:1/-1}
 
-.card{
-  background:var(--surface);border:1px solid var(--line);border-radius:14px;
-  padding:18px;margin:0 0 12px;
-}
+section{padding:40px 0 0;scroll-margin-top:64px}
+h2{margin:0 0 6px;font-size:1.5rem;letter-spacing:-.01em}
+.sub{margin:0 0 20px;color:var(--muted);font-size:.95rem}
 .eyebrow{margin:0 0 6px;font-size:11.5px;letter-spacing:.10em;text-transform:uppercase;color:var(--accent)}
+.badge{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:100px;border:1px solid var(--line);color:var(--muted);font-size:10.5px;letter-spacing:.06em}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 12px}
 .card h3{margin:0 0 8px;font-size:1.12rem;line-height:1.3}
 .card p.body{margin:0;color:var(--muted);font-size:.95rem}
+.shot{margin:14px 0 0}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:1400/788;border-radius:10px;border:1px solid var(--line);background:#0b1220}
+.metrics{display:flex;gap:26px;margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line)}
+.metrics b{display:block;font-size:1.1rem;line-height:1.2}
+.metrics span{display:block;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
 .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:14px 0 0;padding:0}
 .tags li{font-size:12px;padding:4px 10px;border-radius:100px;border:1px solid var(--line);color:var(--ink)}
-.stack{margin:10px 0 0;font-size:12px;color:var(--muted);letter-spacing:.01em}
 
-.timeline{list-style:none;margin:0;padding:0;position:relative}
-.timeline li{position:relative;padding:0 0 24px 22px;border-left:1px solid var(--line)}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{position:relative;padding:0 0 22px 20px;border-left:1px solid var(--line)}
 .timeline li:last-child{border-left-color:transparent;padding-bottom:0}
-.timeline li::before{
-  content:"";position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;
-  background:var(--accent);box-shadow:0 0 0 4px rgba(94,234,212,.12);
-}
+.timeline li::before{content:"";position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(94,234,212,.12)}
 .when{margin:0 0 2px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
 .timeline h3{margin:0;font-size:1.08rem}
 .org{margin:2px 0 6px;font-size:13.5px;color:var(--muted)}
@@ -80,27 +87,24 @@ h2{margin:0 0 6px;font-size:1.5rem;letter-spacing:-.01em}
 
 .skills{display:grid;gap:12px}
 .skill{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
-.skill h3{margin:0 0 10px;font-size:.95rem}
-.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.skill h3{margin:0 0 10px;font-size:.98rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:10px 0 0;padding:0}
 .chips li{font-size:12.5px;padding:4px 10px;border-radius:6px;background:rgba(148,178,214,.09);color:var(--ink)}
 
-.contact{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;margin:44px 0 0}
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;margin:40px 0 0}
 .contact h2{margin-bottom:8px}
 .contact p{margin:0 0 18px;color:var(--muted)}
 .links{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.links a{
-  display:flex;align-items:center;justify-content:space-between;gap:12px;
-  padding:13px 16px;border:1px solid var(--line);border-radius:10px;
-  color:var(--ink);font-size:15px;min-height:48px;
-}
+.links a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;
+  border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:15px;min-height:48px}
 .links a:hover{border-color:var(--accent);text-decoration:none}
 .links span{color:var(--muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
 
-footer{padding:34px 0 44px;text-align:center;color:var(--muted);font-size:12.5px}
+footer{padding:30px 0 44px;text-align:center;color:var(--muted);font-size:12.5px}
 
 @media(min-width:640px){
-  .hero{padding:76px 0 48px}
-  .stats{grid-template-columns:repeat(4,1fr)}
+  .hero{padding:64px 0 8px}
+  .stats{grid-template-columns:repeat(5,1fr)}
   .skills{grid-template-columns:repeat(2,1fr)}
   .contact{padding:32px}
 }
@@ -108,183 +112,207 @@ footer{padding:34px 0 44px;text-align:center;color:var(--muted);font-size:12.5px
 @media print{
   body{background:#fff;color:#111}
   body::before{display:none}
+  nav{position:static;background:#fff}
   .card,.skill,.contact,.stats{background:#fff;border-color:#ddd}
   .role,.eyebrow,.when,.pill,a{color:#0b6b5f}
-  .lede,.card p.body,.org,.timeline p.body,.contact p,footer,.stack,.stat span,.sub{color:#333}
-  .tags li,.chips li{color:#111}
+  .lede,.card p.body,.org,.timeline p.body,.contact p,footer,.stat span,.sub,.metrics span{color:#333}
+  .tags li,.chips li{color:#111;background:#fff}
+  .shot{break-inside:avoid}
+  .shot img{border-color:#ddd}
   .cta{display:none}
 }
 </style>
 </head>
 <body>
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">Mina Adly <b>Fahmy</b></a>
+    <div class="nav-menu">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-btn">Contact Me</a>
+    </div>
+  </div>
+</nav>
 
 <header class="hero">
   <div class="wrap">
-    <p class="pill">Cairo, Egypt · Available for GIS leadership roles in Egypt and the Gulf</p>
+    <p class="pill">Available · Cairo &amp; Gulf Region</p>
     <h1>Mina Adly Fahmy</h1>
     <p class="role">Geographic Information Systems (GIS) Manager</p>
-    <p class="lede">15 years architecting enterprise spatial systems, BIM-to-GIS integrations, and AI-driven satellite analysis across Egypt's national planning landscape.</p>
-    <div class="stats">
-      <div class="stat"><b>15</b><span>Years experience</span></div>
-      <div class="stat"><b>10+</b><span>Governorates</span></div>
-      <div class="stat"><b>1.5M</b><span>Feddans mapped</span></div>
-      <div class="stat"><b>50–70%</b><span>Efficiency gains</span></div>
-    </div>
+    <p class="lede">15 years architecting enterprise GIS systems, BIM-to-GIS integrations, and AI-driven satellite analysis across Egypt's national planning and agricultural sectors.</p>
     <div class="cta">
-      <a class="btn" href="#projects">View projects</a>
-      <a class="btn ghost" href="#contact">Get in touch</a>
+      <a href="#projects" class="btn">View My Work</a>
+      <a href="#contact" class="btn ghost">Get In Touch</a>
     </div>
+    <div class="stats"><div class="stat"><b>15</b><span>Years of Experience</span></div><div class="stat"><b>1.5M</b><span>Feddans Mapped</span></div><div class="stat"><b>50–70%</b><span>Efficiency Gains</span></div><div class="stat"><b>6</b><span>Team Size Led</span></div><div class="stat"><b>3</b><span>Enterprise DBs</span></div></div>
   </div>
 </header>
 
 <section id="projects">
   <div class="wrap">
-    <h2>Selected work</h2>
-    <p class="sub">Enterprise GIS solutions, spatial analysis, and data infrastructure delivered across Egypt's national planning and agricultural sectors.</p>
-
-    <article class="card">
-      <p class="eyebrow">Web GIS · ArcGIS Experience Builder</p>
-      <h3>Agriculture Atlas — Egyptian Countryside Development</h3>
-      <p class="body">Comprehensive interactive agricultural atlas covering all company land reclamation sites. Integrates soil classification maps, cultivated area extraction from satellite imagery, crop type classification from field surveys, and real-time weather data — all in a live ArcGIS Experience Builder web application.</p>
-      <ul class="tags"><li>1.5M+ feddans</li><li>Live web app</li><li>Multi-governorate coverage</li></ul>
-      <p class="stack">ArcGIS Experience Builder · Sentinel imagery · Soil classification · Arcade · Field Maps</p>
-    </article>
-
-    <article class="card">
-      <p class="eyebrow">Python automation · ArcPy</p>
-      <h3>Enterprise Geodatabase Replication Pipeline</h3>
-      <p class="body">Automated ArcPy script synchronizing data from 3 distributed Enterprise Geodatabases to a central production database — eliminating manual data transfer and reducing sync time by 50%+.</p>
-      <ul class="tags"><li>3 source databases</li><li>50%+ time saved</li></ul>
-      <p class="stack">ArcPy · SDE · Replication · Automation</p>
-    </article>
-
-    <article class="card">
-      <p class="eyebrow">ArcGIS Dashboards · Spatial analytics</p>
-      <h3>Contracts &amp; Land Sales Dashboard</h3>
-      <p class="body">Executive dashboard tracking all company land transactions since establishment. Features interactive parcel maps, time-series charts, and area statistics across investor categories — with 1,519,234 feddans tracked.</p>
-      <ul class="tags"><li>1.5M feddans</li><li>Live · real-time</li></ul>
-      <p class="stack">ArcGIS Dashboards · Arcade · Spatial analytics</p>
-    </article>
-
-    <article class="card">
-      <p class="eyebrow">Enterprise GIS · Database architecture</p>
-      <h3>National GIS Database Schema — GOPP</h3>
-      <p class="body">Designed Egypt's nationwide GIS database schema (El Reef El Masry.gdb) for the General Organization for Physical Planning — standardizing spatial data management across 10+ governorates. Covers Administrative Boundaries, Environmental, Irrigation Networks, Utilities, Soil, Petroleum infrastructure and more, with full topology rules, domains, and subtypes.</p>
-      <ul class="tags"><li>10+ governorates</li><li>8+ datasets</li><li>50+ feature classes</li><li>National scale</li></ul>
-      <p class="stack">Enterprise geodatabase · Topology · Domains · Data Reviewer</p>
-    </article>
-
-    <article class="card">
-      <p class="eyebrow">Urban planning · GIS analysis</p>
-      <h3>Alexandria 2032 Master Plan</h3>
-      <p class="body">Pivotal GIS contributor to Egypt's Alexandria 2032 strategy — delivering spatial analysis, land use modeling, and network analysis shaping the city's long-term urban development.</p>
-      <ul class="tags"><li>Urban planning</li><li>Network analysis</li><li>Land use</li></ul>
-    </article>
-
-    <article class="card">
-      <p class="eyebrow">3D GIS · Urban modeling</p>
-      <h3>3D Model — Zamalek &amp; Garden City</h3>
-      <p class="body">Full 3D urban model of Zamalek Island and Garden City in Cairo — visualizing building heights, land use categories, and urban morphology for spatial planning.</p>
-      <ul class="tags"><li>3D GIS</li><li>ArcGIS Pro</li><li>Urban modeling</li></ul>
-    </article>
-
-    <article class="card">
-      <p class="eyebrow">Remote sensing · Land analysis</p>
-      <h3>Land Cover &amp; NDVI Analysis — Nile Delta</h3>
-      <p class="body">Multispectral satellite analysis of the Nile Delta using Sentinel imagery — producing NDVI indices, land cover classification, and wind speed spatial modeling across Egypt.</p>
-      <ul class="tags"><li>Sentinel</li><li>NDVI</li><li>Land cover</li><li>Change detection</li></ul>
-    </article>
+    <h2>Featured Projects</h2>
+    <p class="sub">Enterprise GIS solutions and spatial infrastructure delivered across Egypt's national planning and agricultural sectors.</p>
+    
+      <article class="card">
+        <p class="eyebrow">Web GIS · Experience Builder<span class="badge">Live App</span></p>
+        <h3>Agriculture Atlas — Egyptian Countryside Development</h3>
+        <figure class="shot">
+          <img src="images/agriculture-atlas.webp" alt="Agriculture Atlas" width="1400" height="788" decoding="async">
+        </figure>
+        <p class="body">Interactive atlas covering all land reclamation sites — soil maps, satellite-extracted crop areas, field surveys, and real-time weather data in a single ArcGIS Experience Builder app.</p>
+        <div class="metrics"><div><b>1.5M+</b><span>Feddans</span></div><div><b>Live</b><span>Web App</span></div></div>
+        <ul class="tags"><li>Experience Builder</li><li>Sentinel</li><li>Soil Classification</li><li>Arcade</li></ul>
+      </article>
+      <article class="card">
+        <p class="eyebrow">ArcGIS Dashboards<span class="badge">Dashboard</span></p>
+        <h3>Contracts &amp; Land Sales Dashboard</h3>
+        <figure class="shot">
+          <img src="images/land-sales-dashboard.webp" alt="Land Sales Dashboard" width="1400" height="788" decoding="async">
+        </figure>
+        <p class="body">Executive dashboard tracking 1,519,234 feddans of land transactions — interactive parcel maps, time-series charts, and investor statistics in real time.</p>
+        <div class="metrics"><div><b>1.5M</b><span>Feddans</span></div><div><b>Live</b><span>Real-time</span></div></div>
+        <ul class="tags"><li>Dashboards</li><li>Arcade</li><li>Spatial Analytics</li></ul>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Python · ArcPy<span class="badge">Automation</span></p>
+        <h3>Enterprise Geodatabase Replication Pipeline</h3>
+        <figure class="shot">
+          <img src="images/geodatabase-replication.webp" alt="Python Script" width="1400" height="788" decoding="async">
+        </figure>
+        <p class="body">ArcPy script synchronizing 3 Enterprise Geodatabases to a central production database — cutting manual sync time by 50%+.</p>
+        <div class="metrics"><div><b>3</b><span>Source DBs</span></div><div><b>50%+</b><span>Time Saved</span></div></div>
+        <ul class="tags"><li>ArcPy</li><li>SDE</li><li>Replication</li></ul>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Database Architecture<span class="badge">National Scale</span></p>
+        <h3>National GIS Database Schema — GOPP</h3>
+        <figure class="shot">
+          <img src="images/gopp-schema.webp" alt="Geodatabase Schema" width="1400" height="788" decoding="async">
+        </figure>
+        <p class="body">Egypt's nationwide GIS schema (El Reef El Masry.gdb) — 8+ feature datasets, 50+ feature classes, full topology rules, domains, and subtypes covering Administrative, Environmental, Utilities, Irrigation, Soil, and more.</p>
+        <div class="metrics"><div><b>8+</b><span>Datasets</span></div><div><b>50+</b><span>Feature Classes</span></div></div>
+        <ul class="tags"><li>Enterprise Geodatabase</li><li>Topology</li><li>Data Reviewer</li></ul>
+      </article>
+      <article class="card">
+        <p class="eyebrow">3D GIS · Urban</p>
+        <h3>3D Model — Zamalek &amp; Garden City</h3>
+        <figure class="shot">
+          <img src="images/3d-zamalek.webp" alt="3D Zamalek" width="1400" height="788" decoding="async">
+        </figure>
+        <p class="body">Full 3D urban model of Zamalek Island and Garden City, Cairo — building heights, land use, and urban morphology.</p>
+        <ul class="tags"><li>3D GIS</li><li>ArcGIS Pro</li></ul>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Remote Sensing</p>
+        <h3>Land Cover &amp; NDVI — Nile Delta</h3>
+        <figure class="shot">
+          <img src="images/ndvi-nile-delta.webp" alt="GIS Analyses" width="1400" height="788" decoding="async">
+        </figure>
+        <p class="body">Multispectral analysis — NDVI, land cover classification, Change Detection, and wind speed modeling using Sentinel imagery.</p>
+        <ul class="tags"><li>Sentinel</li><li>NDVI</li><li>Change Detection</li></ul>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Power BI · Analytics</p>
+        <h3>Power BI Analytical Dashboards</h3>
+        <figure class="shot">
+          <img src="images/power-bi.webp" alt="Power BI" width="1400" height="788" decoding="async">
+        </figure>
+        <p class="body">HR, Airline Delay, and Sales analytics dashboards with advanced DAX measures, KPIs, and interactive visuals.</p>
+        <ul class="tags"><li>Power BI</li><li>DAX</li><li>Analytics</li></ul>
+      </article>
   </div>
 </section>
 
 <section id="experience">
   <div class="wrap">
-    <h2>Experience</h2>
-    <p class="sub">15 years progressing from GIS Technician to GIS Manager across government bodies, planning agencies, and the private sector.</p>
-
-    <ol class="timeline">
-      <li>
-        <p class="when">2018 – Present</p>
-        <h3>GIS Manager</h3>
-        <p class="org">Egyptian Countryside Development Company (ECDC) · Cairo</p>
-        <p class="body">Leading enterprise GIS for national rural and agricultural development. Architected multiuser geodatabases, built Python automation reducing processing time by 50–70%, pioneered BIM-to-GIS integration, and managed a team of 6 GIS specialists.</p>
-      </li>
-      <li>
-        <p class="when">2013 – 2018</p>
-        <h3>GIS Expert</h3>
-        <p class="org">General Organization for Physical Planning (GOPP) · Cairo</p>
-        <p class="body">Designed the nationwide GIS database schema covering 10+ governorates. Pivotal contributor to Alexandria 2032 Master Plan. Led large-scale data migration and quality control processes.</p>
-      </li>
-      <li>
-        <p class="when">2012 – 2013</p>
-        <h3>GIS Analyst</h3>
-        <p class="org">Group of Integrated Design (GRID) · Cairo</p>
-        <p class="body">Led GIS team operations, site suitability analysis, and contributed spatial analysis to Alexandria 2032 urban planning initiative.</p>
-      </li>
-      <li>
-        <p class="when">2010 – 2012</p>
-        <h3>GIS Specialist</h3>
-        <p class="org">Egyptian Planners Office · Cairo</p>
-        <p class="body">Prepared detailed urban plans for El Sharkia, Beni-Suef, and El Behera governorates using satellite imagery digitization and field survey integration.</p>
-      </li>
-      <li>
-        <p class="when">2008 – 2010</p>
-        <h3>GIS Technician</h3>
-        <p class="org">Egyptian Group for Engineering Consulting (EGAP) · Cairo</p>
-        <p class="body">Foundation in geospatial data collection, database management, spatial analysis, and map production for engineering projects.</p>
-      </li>
-    </ol>
+    <h2>Work Experience</h2>
+    <p class="sub">From GIS Technician to GIS Manager — 15 years across government agencies, national planning bodies, and private sector.</p>
+    <ul class="timeline">
+        <li>
+          <p class="when">2018 – Present · 7 Years</p>
+          <h3>GIS Manager</h3>
+          <p class="org">Egyptian Countryside Development Company (ECDC) · Cairo</p>
+          <p class="body">Leading enterprise GIS for national rural and agricultural development. Architected multiuser geodatabases, built Python automation reducing processing time by 50–70%, pioneered BIM-to-GIS integration converting Revit models to GIS datasets, applied Deep Learning for Object Detection on satellite imagery, and managed a team of 6 GIS specialists.</p>
+          <ul class="chips"><li>ArcGIS Enterprise</li><li>Python/ArcPy</li><li>BIM to GIS</li><li>Deep Learning</li><li>Remote Sensing</li><li>Team Lead</li><li>Power BI</li></ul>
+        </li>
+        <li>
+          <p class="when">2013 – 2018 · 5 Years</p>
+          <h3>GIS Expert</h3>
+          <p class="org">General Organization for Physical Planning (GOPP) · Cairo</p>
+          <p class="body">Designed Egypt's nationwide GIS database schema. Pivotal contributor to Alexandria 2032 Master Plan. Led large-scale data migration across multiple governorates.</p>
+          <ul class="chips"><li>National GIS DB</li><li>Urban Planning</li><li>Data Migration</li></ul>
+        </li>
+        <li>
+          <p class="when">2012 – 2013 · 1 Year</p>
+          <h3>GIS Analyst</h3>
+          <p class="org">Group of Integrated Design (GRID) · Cairo</p>
+          <p class="body">Led GIS team, site suitability analysis, and contributed to Alexandria 2032 urban planning initiative.</p>
+          <ul class="chips"><li>Site Suitability</li><li>Spatial Modeling</li></ul>
+        </li>
+        <li>
+          <p class="when">2010 – 2012 · 2 Years</p>
+          <h3>GIS Specialist</h3>
+          <p class="org">Egyptian Planners Office · Cairo</p>
+          <p class="body">Urban plans for El Sharkia, Beni-Suef, and El Behera governorates. Satellite imagery digitization and field survey integration.</p>
+          <ul class="chips"><li>Urban Plans</li><li>Field Surveys</li></ul>
+        </li>
+        <li>
+          <p class="when">2008 – 2010 · 2 Years</p>
+          <h3>GIS Technician</h3>
+          <p class="org">Egyptian Group for Engineering Consulting (EGAP) · Cairo</p>
+          <p class="body">Foundation in geospatial data collection, spatial analysis, and cartographic production for engineering projects.</p>
+          <ul class="chips"><li>Data Collection</li><li>Cartography</li></ul>
+        </li>
+    </ul>
   </div>
 </section>
 
 <section id="skills">
   <div class="wrap">
-    <h2>Technical skills</h2>
+    <h2>Technical Skills</h2>
     <p class="sub">Deep expertise across the full GIS stack — from enterprise architecture to AI-driven spatial analysis.</p>
     <div class="skills">
-      <div class="skill">
-        <h3>Enterprise GIS</h3>
-        <ul class="chips"><li>ArcGIS Enterprise</li><li>Portal</li><li>ArcGIS Server</li><li>DataStore</li><li>Multiuser geodatabase</li><li>Versioning</li><li>Replication</li></ul>
-      </div>
-      <div class="skill">
-        <h3>AI &amp; deep learning</h3>
-        <ul class="chips"><li>Object detection</li><li>Image classification</li><li>ArcGIS Image Analyst</li><li>Change detection</li><li>Land use / land cover</li></ul>
-      </div>
-      <div class="skill">
-        <h3>Remote sensing</h3>
-        <ul class="chips"><li>Sentinel</li><li>Landsat</li><li>NDVI</li><li>Multispectral</li><li>Change detection</li></ul>
-      </div>
-      <div class="skill">
-        <h3>Python &amp; automation</h3>
-        <ul class="chips"><li>ArcPy</li><li>Geoprocessing automation</li><li>ModelBuilder</li><li>Scripting</li></ul>
-      </div>
-      <div class="skill">
-        <h3>Web GIS</h3>
-        <ul class="chips"><li>Experience Builder</li><li>ArcGIS Dashboards</li><li>Field Maps</li><li>Survey123</li><li>Arcade</li><li>Notebooks</li></ul>
-      </div>
-      <div class="skill">
-        <h3>BIM to GIS</h3>
-        <ul class="chips"><li>Revit → GIS</li><li>IFC conversion</li><li>3D modeling</li><li>Digital twin</li></ul>
-      </div>
+        <div class="skill">
+          <h3>Enterprise GIS</h3>
+          <ul class="chips"><li>ArcGIS Enterprise</li><li>Portal</li><li>ArcGIS Server</li><li>DataStore</li><li>Multiuser Geodatabase</li><li>Versioning</li><li>Replication</li></ul>
+        </div>
+        <div class="skill">
+          <h3>AI &amp; Deep Learning</h3>
+          <ul class="chips"><li>Object Detection</li><li>Image Classification</li><li>ArcGIS Image Analyst</li><li>Change Detection</li><li>Model Training</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Remote Sensing</h3>
+          <ul class="chips"><li>Sentinel</li><li>Landsat</li><li>NDVI</li><li>Multispectral</li><li>Land Cover Mapping</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Python &amp; Automation</h3>
+          <ul class="chips"><li>ArcPy</li><li>Geoprocessing Automation</li><li>ModelBuilder</li><li>ArcGIS Notebooks</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Web GIS &amp; Field</h3>
+          <ul class="chips"><li>Experience Builder</li><li>ArcGIS Dashboards</li><li>Field Maps</li><li>Survey123</li><li>Arcade</li></ul>
+        </div>
+        <div class="skill">
+          <h3>BIM to GIS &amp; 3D</h3>
+          <ul class="chips"><li>Revit → GIS</li><li>IFC Conversion</li><li>3D Modeling</li><li>Digital Twin</li></ul>
+        </div>
     </div>
   </div>
 </section>
 
 <div class="wrap">
-  <section id="contact" class="contact">
-    <h2>Let's work together</h2>
+  <div class="contact" id="contact">
+    <h2>Let's Work Together</h2>
     <p>Open to senior GIS roles, consultancy opportunities, and collaborative projects across Egypt and the Gulf region.</p>
     <ul class="links">
-      <li><a href="mailto:Mina.kerzon@outlook.com"><span>Email</span>Mina.kerzon@outlook.com</a></li>
-      <li><a href="tel:+201289912340"><span>Phone</span>+20 128 991 2340</a></li>
-      <li><a href="https://www.linkedin.com/in/minaadly-gis-manager/" target="_blank" rel="noopener"><span>LinkedIn</span>minaadly-gis-manager</a></li>
+      <li><a href="mailto:Mina.kerzon@outlook.com">Mina.kerzon@outlook.com <span>Email</span></a></li>
+      <li><a href="tel:+201289912340">+201289912340 <span>Phone</span></a></li>
+      <li><a href="https://www.linkedin.com/in/minaadly-gis-manager/" target="_blank" rel="noopener">LinkedIn <span>Profile</span></a></li>
     </ul>
-  </section>
+  </div>
+  <footer>© 2026 Mina Adly Fahmy · GIS Manager · Cairo, Egypt</footer>
 </div>
-
-<footer>
-  <div class="wrap">© 2026 Mina Adly Fahmy · GIS Manager · Cairo, Egypt</div>
-</footer>
-
 </body>
 </html>
